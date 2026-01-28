@@ -6,3 +6,7 @@ This lab explores TCP network scanning techniques at multiple levels. Starting w
 ## Open a TCP connection to the IP 10.0.5.21 on port 80 that immediately closes
 
 `bash -c "echo >/dev/tcp/10.0.5.21/80"`
+
+Wireshark Capture
+
+<img width="976" height="153" alt="image" src="https://github.com/user-attachments/assets/0c02e7ee-f269-4af4-bdf4-2a56b0f5ceeb" />
