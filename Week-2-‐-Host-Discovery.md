@@ -13,7 +13,7 @@ This lab focuses on identifying live hosts on the target network 10.0.5.0/24 usi
 
 ## Write either a bash script to ping ip's in the range of 10.0.5.2 - 10.0.5.50
 
-* Your script should output a list of "up ip addresses" into a file called sweep.txt
+Your script should output a list of "up ip addresses" into a file called sweep.txt
 
 <img width="670" height="73" alt="image" src="https://github.com/user-attachments/assets/281d3c7a-f919-45f4-b974-4948a22ed797" />
 
