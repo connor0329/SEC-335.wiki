@@ -10,3 +10,7 @@ This lab explores TCP network scanning techniques at multiple levels. Starting w
 Wireshark Capture
 
 <img width="976" height="153" alt="image" src="https://github.com/user-attachments/assets/0c02e7ee-f269-4af4-bdf4-2a56b0f5ceeb" />
+
+### What to look for
+
+#### 3 Way Handshake
