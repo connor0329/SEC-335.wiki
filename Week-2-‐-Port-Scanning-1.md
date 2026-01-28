@@ -30,3 +30,7 @@ Wireshark Capture
 * Packet with `[ACK]` flag (acknowledging the FIN)
 * Packet with `[FIN,ACK]` flags (other side saying "I'm done too")
 * Final `[ACK]` packet (acknowledging the second FIN)
+
+## Build a Custom Port Scanning Script 
+
+<img width="460" height="272" alt="image" src="https://github.com/user-attachments/assets/97b2f19b-435f-4f72-9b00-3f320a21d947" />
