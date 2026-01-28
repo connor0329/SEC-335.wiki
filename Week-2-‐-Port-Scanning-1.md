@@ -63,7 +63,12 @@ Printing The IP Address with their Open Ports
 * For each IP prints, the IP Address, a tab for spacing `/t`, then the open port numbers attached to that IP (key)
 
 
-##
+## Find the /dev/tcp/hostIP/TCPport file 
+
+> [!NOTE]
+This is a trick question `/dev/tcp` doesn't actually exists as a file or directory
+
+
 
 
 
