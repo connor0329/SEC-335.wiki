@@ -69,7 +69,10 @@ Printing The IP Address with their Open Ports
 This is a trick question `/dev/tcp` doesn't actually exists as a file or directory
 
 
+`/dev/tcp` is a bash built-in feature, not a real file. It's sometimes called a "pseudo-device" because it acts like a device file, but it only exists inside bash itself.
 
-
-
+* When bash sees a redirect to `/dev/tcp/HOST/PORT`, it intercepts it before the operating system even looks for the file
+* Bash itself opens a TCP socket connection to that host and port
+* This happens entirely within the bash process - no actual file is involved
+* Shells (like sh, zsh without special config) don't have this feature, which is why you need bash -c in your script
    
