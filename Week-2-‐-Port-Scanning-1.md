@@ -1,2 +1,8 @@
 # Lab 
 
+This lab explores TCP network scanning techniques at multiple levels. Starting with basic bash commands and the `/dev/tcp` pseudo-device, you'll manually craft TCP connections while observing the three-way handshake in Wireshark. You'll then build a custom bash port scanner that targets multiple hosts and ports, adding error handling and output formatting. Finally, you'll examine Nmap's scanning behavior - comparing default scans, single port scans, and privileged vs unprivileged execution - while analyzing the TCP flags and host discovery processes in packet captures. The goal is to understand how port scanning works under the hood, from raw TCP connections to automated scanning tools.
+
+
+## Open a TCP connection to the IP 10.0.5.21 on port 80 that immediately closes
+
+`bash -c "echo >/dev/tcp/10.0.5.21/80"`
