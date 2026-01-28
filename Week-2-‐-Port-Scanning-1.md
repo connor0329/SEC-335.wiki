@@ -26,4 +26,7 @@ Wireshark Capture
 
 #### End of Connection
 
-* 
+* Packet with `[FIN,ACK]` flags (one side saying "I'm done")
+* Packet with `[ACK]` flag (acknowledging the FIN)
+* Packet with `[FIN,ACK]` flags (other side saying "I'm done too")
+* Final `[ACK]` packet (acknowledging the second FIN)
