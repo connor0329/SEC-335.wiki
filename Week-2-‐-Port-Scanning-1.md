@@ -14,3 +14,16 @@ Wireshark Capture
 ### What to look for
 
 #### 3 Way Handshake
+
+* Packet with `[SYN]` flag (host)
+* Following packet with `[SYN,ACK]` (server)
+* Following packet `[ACK]` flag (host)
+
+#### Data Transfer (the push)
+
+* Packets with `[PSH,ACK]` flags 
+* May also see just `[ACK]` flags which are acknowledging the receipt
+
+#### End of Connection
+
+* 
