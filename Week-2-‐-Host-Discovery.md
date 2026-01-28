@@ -33,4 +33,15 @@ Your script should output a list of "up ip addresses" into a file called sweep2.
 * Redirected the extra error messages to `/dev/null`
 
 
+## Use nmap's -sn switch to scan 10.0.5.21, it should report that it is up
+
+Capture traffic on eth0 using Wireshark
+
+`nmap -sn 10.0.5.21`
+
+<img width="932" height="80" alt="image" src="https://github.com/user-attachments/assets/b2dfa2e5-9356-4a8a-b60c-095881462ba0" />
+
+* 
+
+
 
