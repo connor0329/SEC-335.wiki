@@ -41,9 +41,12 @@ Capture traffic on eth0 using Wireshark
 <img width="932" height="80" alt="image" src="https://github.com/user-attachments/assets/b2dfa2e5-9356-4a8a-b60c-095881462ba0" />
 
 * nmap uses both IMCP (ping) and TCP protocols to try and get a response 
-* nmap tries to initiate a TCP connection on port 80 
-   * Port 80 is the HTTP port for web servers which a firewall would be more likely to allow traffic from than a random IP 
-* If you get a response like a [ACK] or [RST] packet this confirms the host is ALIVE
+* nmap tries to initiate a TCP connection on port 443 and 80 from  
+   * Port 80 and 443 are the HTTP & HTTPs ports for web servers which a firewall would be more likely to allow traffic to 
+* If you get a response like a [RST] packet this confirms the host is ALIVE
+
+
+## Write a bash one liner or script that conducts an nmap -sn scan of 10.0.5.2-50
 
 
 
