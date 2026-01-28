@@ -48,5 +48,9 @@ Capture traffic on eth0 using Wireshark
 
 ## Write a bash one liner or script that conducts an nmap -sn scan of 10.0.5.2-50
 
+<img width="550" height="33" alt="image" src="https://github.com/user-attachments/assets/97f71d38-e8d2-4fdb-9982-fcdbfbb5c02c" />
 
+<img width="203" height="152" alt="image" src="https://github.com/user-attachments/assets/6e63140d-675a-4eb6-961c-790487333bb7" />
+
+* Reveals a hidden up machine "10.0.5.31" thanks to the use of TCP connections 
 
