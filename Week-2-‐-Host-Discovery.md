@@ -32,20 +32,18 @@ Your script should output a list of "up ip addresses" into a file called sweep2.
 * Using the `-a`, alive, flag it will return only the IP addresses that respond
 * Redirected the extra error messages to `/dev/null`
 
-<img width="227" height="142" alt="image" src="https://github.com/user-attachments/assets/d97a747e-b082-44f7-bfa1-45fa4cbecc93" />
-
-
 ## Use nmap's -sn switch to scan 10.0.5.21, it should report that it is up
 
 Capture traffic on eth0 using Wireshark
 
 `nmap -sn 10.0.5.21`
 
-<img width="403" height="92" alt="image" src="https://github.com/user-attachments/assets/10a0e6ca-96b4-429a-ad8d-f04b59d72f62" />
-
 <img width="932" height="80" alt="image" src="https://github.com/user-attachments/assets/b2dfa2e5-9356-4a8a-b60c-095881462ba0" />
 
-* 
+* nmap uses both IMCP (ping) and TCP protocols to try and get a response 
+* nmap tries to initiate a TCP connection on port 80 
+   * Port 80 is the HTTP port for web servers which a firewall would be more likely to allow traffic from than a random IP 
+* If you get a response like a [ACK] or [RST] packet this confirms the host is ALIVE
 
 
 
