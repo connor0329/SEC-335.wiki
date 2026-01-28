@@ -84,3 +84,15 @@ This is a trick question `/dev/tcp` doesn't actually exists as a file or directo
 <img width="929" height="95" alt="image" src="https://github.com/user-attachments/assets/04a1e2b1-7060-453f-a058-0866d958d3cb" />
 
 You will notice right away that the default nmap scan begins by an ICMP echo request, a SYN to 80 and 443 and an ICMP timestamp request.  It then SYN scans 1000 popular ports.
+
+### Find two ports that are open from the 1000 SYN scans sent out
+
+#### 1. Open Port (22)
+
+<img width="939" height="48" alt="image" src="https://github.com/user-attachments/assets/1ecb9a34-e864-4400-b157-3cadaf1e86fd" />
+
+#### 2. Open Port (3389)
+
+<img width="975" height="82" alt="image" src="https://github.com/user-attachments/assets/b50c66ef-d432-49f3-adce-7cdba100f7cf" />
+
+
