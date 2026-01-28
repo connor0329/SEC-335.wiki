@@ -6,8 +6,6 @@ This lab focuses on identifying live hosts on the target network 10.0.5.0/24 usi
 
 `ping 10.0.5.21`
 
-### Deliverable 1.  Provide a screenshot similar to the one below that shows 1 outbound ping and the captured request and reply.
-
 <img width="587" height="249" alt="image" src="https://github.com/user-attachments/assets/75991705-b1b7-4cda-8d4b-2353635ba023" />
 
 
