@@ -21,4 +21,7 @@ Your script should output a list of "up ip addresses" into a file called sweep.t
 * Looks for a successful ping denoted by a response containing "64 bytes from"
 * Prints only the IP field of a successful response 
    * Cuts the ":" character attached 
-* Appends each successful IPs ping to the "sweep.txt" file
+* Appends each successful pings IP address to the "sweep.txt" file
+
+
+## 
