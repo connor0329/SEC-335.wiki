@@ -35,14 +35,36 @@ Wireshark Capture
 
 <img width="460" height="272" alt="image" src="https://github.com/user-attachments/assets/97b2f19b-435f-4f72-9b00-3f320a21d947" />
 
+Error Checking
+
 * Error checking at the top for two arguments 
+
+Defining Variables
+
 * Assigns the given arguments to the variables `$hostfile, $portfile`
+
+For Loop Used to retrieve the IP Address associated with their Open Ports
+
 * **Outer Loop** For loop that parses through each IP in the given `$hostfile`
 * **Inner Loop** Nested for loop that parses through each tcp port in the given `$portfile`, to try against the specific IP we're on in the Outer loop
+
+Appending to "Results" Array using Key-Value 
+
 * Attempts to establish a TCP connection based on the given "IP Address" and "Port number" we are on in the loop
    * Redirects the errors using `>/dev/null`
 * If the connection **Succeeds**, Creates the IP address we are on in the loop as a **Key**
-   * Appends the open port to the IPs key in the array 
+   * Appends the open port to the IPs **key** in the array as a `value`
+   * An associative array (key-value) is declared at the top of the script to hold these "results"
+
+Printing The IP Address with their Open Ports
+
+* Declare the column structure for printing the results
+* Loops through all **keys**(IP Addresses) in the "results" array 
+* For each IP prints, the IP Address, a tab for spacing `/t`, then the open port numbers attached to that IP (key)
+
+
+##
+
 
 
    
