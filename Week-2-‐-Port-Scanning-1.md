@@ -34,3 +34,15 @@ Wireshark Capture
 ## Build a Custom Port Scanning Script 
 
 <img width="460" height="272" alt="image" src="https://github.com/user-attachments/assets/97b2f19b-435f-4f72-9b00-3f320a21d947" />
+
+* Error checking at the top for two arguments 
+* Assigns the given arguments to the variables `$hostfile, $portfile`
+* **Outer Loop** For loop that parses through each IP in the given `$hostfile`
+* **Inner Loop** Nested for loop that parses through each tcp port in the given `$portfile`, to try against the specific IP we're on in the Outer loop
+* Attempts to establish a TCP connection based on the given "IP Address" and "Port number" we are on in the loop
+   * Redirects the errors using `>/dev/null`
+* If the connection **Succeeds**, Creates the IP address we are on in the loop as a **Key**
+   * Appends the open port to the IPs key in the array 
+
+
+   
