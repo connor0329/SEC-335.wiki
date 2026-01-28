@@ -28,8 +28,8 @@ Your script should output a list of "up ip addresses" into a file called sweep2.
 
 <img width="402" height="28" alt="image" src="https://github.com/user-attachments/assets/bee84948-332c-4dbd-b253-9c4bb1ce9c11" />
 
-* Using the `-generate` flag pings IPs within the specified IP range
-* Using the -alive flag it will return only the IP addresses that respond
+* Using the `-g`, generate, flag pings IPs within the specified IP range
+* Using the `-a`, alive, flag it will return only the IP addresses that respond
 * Redirected the extra error messages to `/dev/null`
 
 
