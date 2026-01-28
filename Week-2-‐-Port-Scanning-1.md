@@ -76,3 +76,11 @@ This is a trick question `/dev/tcp` doesn't actually exists as a file or directo
 * This happens entirely within the bash process - no actual file is involved
 * Shells (like sh, zsh without special config) don't have this feature, which is why you need bash -c in your script
    
+
+## Run a nmap default scan against 10.0.5.31
+
+`sudo nmap 10.0.5.31`
+
+<img width="929" height="95" alt="image" src="https://github.com/user-attachments/assets/04a1e2b1-7060-453f-a058-0866d958d3cb" />
+
+You will notice right away that the default nmap scan begins by an ICMP echo request, a SYN to 80 and 443 and an ICMP timestamp request.  It then SYN scans 1000 popular ports.
