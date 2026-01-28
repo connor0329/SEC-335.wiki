@@ -22,4 +22,15 @@ Your script should output a list of "up ip addresses" into a file called sweep.t
 * Appends each successful pings IP address to the "sweep.txt" file
 
 
-## 
+## Using fping Write either a bash script to ping ip's in the range of 10.0.5.2 - 10.0.5.50
+
+Your script should output a list of "up ip addresses" into a file called sweep2.txt
+
+<img width="402" height="28" alt="image" src="https://github.com/user-attachments/assets/bee84948-332c-4dbd-b253-9c4bb1ce9c11" />
+
+* Using the `-generate` flag pings IPs within the specified IP range
+* Using the -alive flag it will return only the IP addresses that respond
+* Redirected the extra error messages to `/dev/null`
+
+
+
