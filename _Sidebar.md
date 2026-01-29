@@ -3,5 +3,5 @@
 
 # Week 2:
 [[Host Discovery]]  
-[[1. Port Scanning]]
+[[1. Port Scanning]]   
 [[2. Port Scanning]]
