@@ -87,6 +87,8 @@ You will notice right away that the default nmap scan begins by an ICMP echo req
 
 ### Find two ports that are open from the 1000 SYN scans sent out
 
+You are looking for responses from the server on the same target port that a SYN scan was sent out from
+
 #### 1. Open Port (22)
 
 <img width="939" height="48" alt="image" src="https://github.com/user-attachments/assets/1ecb9a34-e864-4400-b157-3cadaf1e86fd" />
@@ -96,3 +98,16 @@ You will notice right away that the default nmap scan begins by an ICMP echo req
 <img width="975" height="82" alt="image" src="https://github.com/user-attachments/assets/b50c66ef-d432-49f3-adce-7cdba100f7cf" />
 
 
+## Run a nmap scan against 10.0.5.31 on just port 3389 as a privileged (sudo) and unprivileged user (default)
+
+### Sudo 
+
+`sudo nmap 10.0.5.31 -p 3389`
+
+<img width="967" height="116" alt="image" src="https://github.com/user-attachments/assets/3d5e3f7a-43d3-4550-b521-7fa6d16b9c3d" />
+
+### Default User
+
+`nmap 10.0.5.31 -p 3389`
+
+<img width="973" height="48" alt="image" src="https://github.com/user-attachments/assets/f9588e63-7c7e-4da1-8c17-6f6e92f8ed1a" />
