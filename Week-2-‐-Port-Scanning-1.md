@@ -120,4 +120,14 @@ You are looking for responses from the server on the same target port that a SYN
 * The intended result for **default** is
    * Performs a TCP connect scan (Three way Handshake that closes with `[FIN]`)
    * 4-6 total packets
-   * default privileges does not allow nmap to craft raw packets
+   * Default privileges does not allow nmap to craft raw packets
+
+## Run an nmap scan against 10.0.5.31 using the `-Pn` flag on port 3389
+
+`sudo nmap -Pn 10.0.5.31 -p 3389`
+
+<img width="939" height="91" alt="image" src="https://github.com/user-attachments/assets/77635551-63d0-4f41-8691-628866652939" />
+
+`-Pn` flag tells nmap to skip the host discovery 
+
+* If you refer to [Default nmap scan](#run-a-nmap-default-scan-against-10.0.5.31) 
