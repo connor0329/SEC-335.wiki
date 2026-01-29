@@ -130,4 +130,5 @@ You are looking for responses from the server on the same target port that a SYN
 
 `-Pn` flag tells nmap to skip the host discovery 
 
-* If you refer to [Default nmap scan](#run-a-nmap-default-scan-against-10.0.5.31) 
+* If you refer to [Default nmap scan](#run-a-nmap-default-scan-against-10.0.5.31) you'll see nmap by default sends a ICMP echo request, SYN to ports 80 and 443, and an ICMP timestamp request 
+   * Running `nmap` with the `-Pn` flag skips all of those steps and goes right into scanning the specified port
