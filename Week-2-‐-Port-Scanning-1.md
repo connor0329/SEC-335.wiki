@@ -111,3 +111,5 @@ You are looking for responses from the server on the same target port that a SYN
 `nmap 10.0.5.31 -p 3389`
 
 <img width="973" height="48" alt="image" src="https://github.com/user-attachments/assets/f9588e63-7c7e-4da1-8c17-6f6e92f8ed1a" />
+
+* The only difference
