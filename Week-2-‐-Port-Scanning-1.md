@@ -112,4 +112,12 @@ You are looking for responses from the server on the same target port that a SYN
 
 <img width="973" height="48" alt="image" src="https://github.com/user-attachments/assets/f9588e63-7c7e-4da1-8c17-6f6e92f8ed1a" />
 
-* The only difference is 
+* The only difference I was able to notice is the source ports but nmap changes the source port be default
+* The intended result for **sudo** is:
+   * Sudo sends a SYN Scan (`[SYN]`, `[SYN,ACK]`, `[RST]`)
+   * Sudo privileges allows nmap to craft raw packets 
+   * 3 total packets
+* The intended result for **default** is
+   * Performs a TCP connect scan (Three way Handshake that closes with `[FIN]`)
+   * 4-6 total packets
+   * default privileges does not allow nmap to craft raw packets
