@@ -2,4 +2,4 @@
 [[Week 1 ‐ Passive Recon]]
 # Week 2:
 [[Host Discovery]]  
-[[Port Scanning 1]]
+[[1. Port Scanning]]
