@@ -100,10 +100,12 @@ dig @8.8.8.8 +short NS zonetransfer.me
 
 ### Perform a Zone Transfer on both name servers 
 
-1. ```bash
+1. 
+```bash
 dig axfr @nsztm1.digi.ninja zonetransfer.me > zt.txt
 ```
 
-2. ```bash
+2. 
+```bash
 dig axfr @nsztm2.digi.ninja zonetransfer.me > zt.txt
 ```
