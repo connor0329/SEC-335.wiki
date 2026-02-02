@@ -28,3 +28,17 @@ dig axfr 10.0.5.20
 <img width="346" height="85" alt="image" src="https://github.com/user-attachments/assets/d71bc22b-79a0-48fb-94bd-58ecd07e4589" />
 
 * This won't work because 10.0.5.20 is a secured DNS server
+
+
+### Try a reverse lookup
+
+We can force nslookup to use a specific dns server (10.0.5.20) to lookup a host (10.0.5.21)
+
+`nslookup 10.0.5.21 10.0.5.20`
+
+<img width="348" height="39" alt="image" src="https://github.com/user-attachments/assets/4a848dce-850f-4c41-b43e-17c278cc3437" />
+
+
+###  Write a script that takes a network prefix and a specific dns server in which to perform a lookup
+
+
