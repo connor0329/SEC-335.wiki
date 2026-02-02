@@ -84,7 +84,7 @@ sudo nmap -sL 10.0.5.1-254 --dns-server 10.0.5.20 | awk '$5 !~ /^[0-9]/'
 
 Refer to the following site:  [Zone Transfer Documentation](https://digi.ninja/projects/zonetransferme.php), the documentation is simply outstanding.
 
-### Perform a Zone Transfer 
+### Finding the DNS Server
 
 ```bash
 dig @8.8.8.8 +short NS zonetransfer.me
@@ -98,3 +98,12 @@ dig @8.8.8.8 +short NS zonetransfer.me
 <img width="325" height="68" alt="image" src="https://github.com/user-attachments/assets/21db566e-2d5a-435b-b7ac-1b9bdcd4a297" />
 
 
+### Perform a Zone Transfer on both name servers 
+
+1. ```bash
+dig axfr @nsztm1.digi.ninja zonetransfer.me > zt.txt
+```
+
+2. ```bash
+dig axfr @nsztm2.digi.ninja zonetransfer.me > zt.txt
+```
