@@ -60,11 +60,15 @@ Figure out how to:
 * Only scan for a single tcp port across 10.0.5.0/24 - `-p 53`
 * Only report open ports - `--open`
 
-`sudo nmap -Pn 10.0.5.1-254 -p 53 --open -oG dns-servers.txt`
+```bash
+sudo nmap -Pn 10.0.5.1-254 -p 53 --open -oG dns-servers.txt
+```
 
 ## Reverse Lookup using nmap
 
-`sudo nmap -sL 10.0.5.1-254 --dns-server 10.0.5.20 | awk '$5 !~ /^[0-9]/'`
+```bash
+sudo nmap -sL 10.0.5.1-254 --dns-server 10.0.5.20 | awk '$5 !~ /^[0-9]/'
+```
 
 - `$5` = the 5th field (word) in each line
 - `!~` = does NOT match
