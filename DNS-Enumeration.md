@@ -84,3 +84,13 @@ sudo nmap -sL 10.0.5.1-254 --dns-server 10.0.5.20 | awk '$5 !~ /^[0-9]/'
 
 Refer to the following site:  [Zone Transfer Documentation](https://digi.ninja/projects/zonetransferme.php), the documentation is simply outstanding.
 
+### Perform a Zone Transfer 
+
+```bash
+dig @8.8.8.8 +short NS zonetransfer.me
+```
+
+* `@8.8.8.8` = The @ symbol tells dig which DNS server to query. In this case, 8.8.8.8 is Google's public DNS server.
+* `+short` = This flag tells dig to give you a short, clean answer - just the results without all the extra information dig normally includes 
+* `NS` = This is the record type you're looking up. NS stands for "Name Server" - it tells you which DNS servers are authoritative for a domain.
+* `zonetransfer.me` = The domain you're looking up
