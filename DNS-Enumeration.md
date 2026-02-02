@@ -25,9 +25,9 @@ A DNS zone transfer is when a DNS server copies its entire database of domain re
 dig axfr 10.0.5.20
 ```
 
-* dig = Domain Information Groper - it's a DNS lookup tool (like nslookup or host, but more powerful)   
-* axfr = This is the query type - it stands for "Asynchronous Full Transfer" (also called a zone transfer)   
-* 10.0.5.20 = The DNS server you're querying
+* `dig` = Domain Information Groper - it's a DNS lookup tool (like nslookup or host, but more powerful)   
+* `axfr` = This is the query type - it stands for "Asynchronous Full Transfer" (also called a zone transfer)   
+* `10.0.5.20` = The DNS server you're querying
 
 <img width="346" height="85" alt="image" src="https://github.com/user-attachments/assets/d71bc22b-79a0-48fb-94bd-58ecd07e4589" />
 
