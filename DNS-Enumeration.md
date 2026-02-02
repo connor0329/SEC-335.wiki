@@ -51,3 +51,16 @@ We can force nslookup to use a specific dns server (10.0.5.20) to lookup a host 
 <img width="413" height="227" alt="image" src="https://github.com/user-attachments/assets/f30e4cfd-44ec-4574-b619-872229a4489f" />
 
 
+## Use nmap to find your DNS servers
+
+Figure out how to:
+
+* Skip host discovery - `-Pn`
+* Use a grepable output to send results to dns-servers2.txt - `-oG` 
+* Only scan for a single tcp port across 10.0.5.0/24 - `-p 53`
+* Only report open ports - `--open`
+
+`sudo nmap -Pn 10.0.5.1-254 -p 53 --open -oG dns-servers.txt`
+
+## Reverse Lookup using nmap
+
