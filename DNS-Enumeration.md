@@ -94,3 +94,7 @@ dig @8.8.8.8 +short NS zonetransfer.me
 * `+short` = This flag tells dig to give you a short, clean answer - just the results without all the extra information dig normally includes 
 * `NS` = This is the record type you're looking up. NS stands for "Name Server" - it tells you which DNS servers are authoritative for a domain.
 * `zonetransfer.me` = The domain you're looking up
+
+<img width="325" height="68" alt="image" src="https://github.com/user-attachments/assets/21db566e-2d5a-435b-b7ac-1b9bdcd4a297" />
+
+
