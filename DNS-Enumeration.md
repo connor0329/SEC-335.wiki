@@ -41,4 +41,13 @@ We can force nslookup to use a specific dns server (10.0.5.20) to lookup a host 
 
 ###  Write a script that takes a network prefix and a specific dns server in which to perform a lookup
 
+<img width="417" height="160" alt="image" src="https://github.com/user-attachments/assets/6a5930b8-e3c4-4305-9e7f-54c633c3ef05" />
+
+* Error checking for two arguments
+* Assigning those arguments variables
+* For loop to parse through .1-254 in the specified IP range 
+* Uses grep to only output the successful reverse lookups
+
+<img width="413" height="227" alt="image" src="https://github.com/user-attachments/assets/f30e4cfd-44ec-4574-b619-872229a4489f" />
+
 
