@@ -64,3 +64,8 @@ Figure out how to:
 
 ## Reverse Lookup using nmap
 
+`sudo nmap -sL 10.0.5.1-254 --dns-server 10.0.5.20 | awk '$5 !~ /^[0-9]/'`
+
+- `$5` = the 5th field (word) in each line
+- `!~` = does NOT match
+- `/^[0-9]/` = a pattern that starts with a number (0-9)
