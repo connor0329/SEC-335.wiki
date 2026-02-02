@@ -76,3 +76,7 @@ sudo nmap -sL 10.0.5.1-254 --dns-server 10.0.5.20 | awk '$5 !~ /^[0-9]/'
 
 <img width="585" height="257" alt="image" src="https://github.com/user-attachments/assets/93358fdd-cda8-4275-a906-6276c03da22d" />
 
+## Zone Transfer
+
+
+
