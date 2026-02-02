@@ -82,5 +82,5 @@ sudo nmap -sL 10.0.5.1-254 --dns-server 10.0.5.20 | awk '$5 !~ /^[0-9]/'
 
 ## Zone Transfer
 
-Refer to the following site:  [https://digi.ninja/projects/zonetransferme.phpLinks to an external site.](https://digi.ninja/projects/zonetransferme.php).  The documentation is simply outstanding.
+Refer to the following site:  [Zone Transfer Documentation](https://digi.ninja/projects/zonetransferme.php).  The documentation is simply outstanding.
 
