@@ -69,3 +69,6 @@ Figure out how to:
 - `$5` = the 5th field (word) in each line
 - `!~` = does NOT match
 - `/^[0-9]/` = a pattern that starts with a number (0-9)
+
+<img width="585" height="257" alt="image" src="https://github.com/user-attachments/assets/93358fdd-cda8-4275-a906-6276c03da22d" />
+
