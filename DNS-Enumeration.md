@@ -9,3 +9,5 @@ Revise your `portscanner.sh` script found in [[1. Port Scanning]]
 
 * Changed the arguments to accept a range of IP's and one singular port
 * For loop that parses through .1-254 in the last octet of the specified range 
+
+<img width="311" height="65" alt="image" src="https://github.com/user-attachments/assets/ab52a2ac-165d-488c-9e50-60dd700c71d2" />
