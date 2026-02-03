@@ -9,6 +9,7 @@
 # Week 3:
 [[DNS Enumeration]]   
 [[PowerShell and DNS]]
+[[DNS Uses TCP and UDP]]
 
 # Github
 
