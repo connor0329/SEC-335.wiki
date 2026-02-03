@@ -25,4 +25,6 @@ nslookup -vc 10.0.5.21 10.0.5.20
 This is a demonstration of how much more efficient UDP is than TCP as TCP requires way more packets
 
 
-## Repeat the Zone transfer from [[]] and Capture on Wireshark
+## Repeat the Zone transfer from [[DNS Enumeration]] and Capture on Wireshark
+
+
