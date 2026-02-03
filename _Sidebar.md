@@ -8,6 +8,7 @@
 
 # Week 3:
 [[DNS Enumeration]]
+[[PowerShell and DNS]]
 
 # Github
 
