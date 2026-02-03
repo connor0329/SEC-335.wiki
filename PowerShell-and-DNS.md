@@ -26,3 +26,5 @@ It turns out this is the instructor's PC in FOSTER 202
    * `[3,2,1,0]` selects array elements in reverse order (reverses the octets)
    * `-join '.'` joins them back together with dots
    * This is needed because in the original output the IPs are in reverse
+
+<img width="475" height="512" alt="image" src="https://github.com/user-attachments/assets/05208adb-aa36-47e3-8e95-9e9958252ce0" />
