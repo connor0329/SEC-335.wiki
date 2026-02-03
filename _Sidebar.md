@@ -7,7 +7,7 @@
 [[2. Port Scanning]]
 
 # Week 3:
-[[DNS Enumeration]]
+[[DNS Enumeration]]   
 [[PowerShell and DNS]]
 
 # Github
