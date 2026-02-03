@@ -27,4 +27,10 @@ This is a demonstration of how much more efficient UDP is than TCP as TCP requir
 
 ## Repeat the Zone transfer from [[DNS Enumeration]] and Capture on Wireshark
 
+```bash
+dig axfr @nsztm.digi.ninja zonetransfer.me
+```
+
+<img width="1170" height="496" alt="image" src="https://github.com/user-attachments/assets/f0dc2751-022a-40c3-88f7-f39a9c4c7d9b" />
+
 
