@@ -100,12 +100,18 @@ dig @8.8.8.8 +short NS zonetransfer.me
 
 ### Perform a Zone Transfer on both name servers 
 
-1. 
 ```bash
 dig axfr @nsztm1.digi.ninja zonetransfer.me > zt.txt
-```
-
-2. 
-```bash
 dig axfr @nsztm2.digi.ninja zonetransfer.me > zt.txt
 ```
+
+#### Parse those files to have readable output
+
+```bash
+cat zt.txt | awk '$4 == "A" {print $1, $5}' | grep -v ";"
+```
+
+* Uses awk to print lines that's 4th field is exactly `A`
+* The `A` record type maps hostnames to IPs
+
+<img width="464" height="420" alt="image" src="https://github.com/user-attachments/assets/560f19da-b92e-47fc-8459-475f41c978d0" />
