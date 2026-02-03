@@ -25,3 +25,4 @@ It turns out this is the instructor's PC in FOSTER 202
    * `.Split('.')` splits the string by dots into an array
    * `[3,2,1,0]` selects array elements in reverse order (reverses the octets)
    * `-join '.'` joins them back together with dots
+   * This is needed because in the original output the IPs are in reverse
