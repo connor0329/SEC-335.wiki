@@ -85,3 +85,8 @@ dirb http://10.0.5.21 -r
 <img width="1166" height="371" alt="image" src="https://github.com/user-attachments/assets/b57d94d5-0903-448a-8b7d-44bf4695dd87" />
 
 You'll be prompted with an username and password as it is a protected directory
+
+## Cracking the HTTP Password
+
+### Hydra
+
