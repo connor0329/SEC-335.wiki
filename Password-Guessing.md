@@ -47,10 +47,10 @@ rsmangler takes a list of words and generates variations by changing capitalizat
 ### Run rsmangler on each shortened wordlist
 
 ```bash
-rsmangler --file frodo_small.txt --output frodo_mangled.txt --min 9 --max 12
-rsmangler --file pippin_clean.txt --output pippin_mangled.txt --min 9 --max 12
-rsmangler --file bilbo_clean.txt --output bilbo_mangled.txt --min 9 --max 12
-rsmangler --file samwise_clean.txt --output samwise_mangled.txt --min 9 --max 12
+rsmangler --file frodo_short.txt --output frodo_mangled.txt --min 9 --max 12
+rsmangler --file pippin_short.txt --output pippin_mangled.txt --min 9 --max 12
+rsmangler --file bilbo_short.txt --output bilbo_mangled.txt --min 9 --max 12
+rsmangler --file samwise_short.txt --output samwise_mangled.txt --min 9 --max 12
 ```
 
 `--min 9` = minimum password length 9 characters
