@@ -18,8 +18,62 @@ Password-guessing tools use wordlists/dictionaries to test combinations of usern
 
 The Custom Wordlist Generator(cewl) included in Kali, crawls websites and creates a custom wordlist. 
 
-#### Use cewl to create a custom wordlist for the shire bio pages
+#### Context
 
 <img width="1160" height="622" alt="image" src="https://github.com/user-attachments/assets/a31267a2-708c-4933-80ee-dd9e0f32b3d2" />
 
 The webpage has multiple other pages within it, Frodo, Pippin, Bilbo, and Samwise
+
+#### Use cewl to create a custom wordlist for the shire bio pages
+
+```bash
+cewl http://10.0.5.21/bios/frodo -w frodo.txt
+cewl http://10.0.5.21/bios/pippin -w pippin.txt
+cewl http://10.0.5.21/bios/bilbo -w bilbo.txt
+cewl http://10.0.5.21/bios/samwise -w samwise.txt
+```
+This crawls each `/bios` page and exports them to a txt (worldlist) associated with the page that was crawled
+
+#### Create a separate, shortened worldlist for each member  
+
+There is a ton of words in the initial custom wordlists we made, chose the 4-5 of the most unique words in each wordlist and add them to a new .txt, member_short.txt
+
+
+
+## rsmangler
+
+rsmangler takes a list of words and generates variations by changing capitalization, substituting letters with numbers or symbols, and adding characters like numbers or special symbols at the end. It creates all the common ways people modify simple words when making passwords, like turning "Frodo" into "Fr0do123" or "FRODO2024!".
+
+### Run rsmangler on each shortened wordlist
+
+```bash
+rsmangler --file frodo_small.txt --output frodo_mangled.txt --min 9 --max 12
+rsmangler --file pippin_clean.txt --output pippin_mangled.txt --min 9 --max 12
+rsmangler --file bilbo_clean.txt --output bilbo_mangled.txt --min 9 --max 12
+rsmangler --file samwise_clean.txt --output samwise_mangled.txt --min 9 --max 12
+```
+
+`--min 9` = minimum password length 9 characters
+`--max 12` = maximum password length 12 characters
+
+## Password Guessing
+
+### Run a scan to determine any listening tcp services to include the service versions
+
+```bash
+sudo nmap -sV 10.0.5.21
+```
+
+<img width="698" height="212" alt="image" src="https://github.com/user-attachments/assets/8a2ed8d2-fff2-4852-9d67-70f94eb4cda6" />
+
+Both the ssh and http ports are open as well as another named "zues-admin" on port 9090
+
+
+### dirb
+dirb is a web directory scanner that tests common directory and file names against a web server to discover hidden or unlinked content that isn't advertised on the site. It uses a wordlist of typical directory names and reports which ones actually exist on the target server.
+
+```bash
+dirb http://10.0.5.21 -r 
+```
+
+`-r` (non-recursive): Non-recursion limits the scan to only top-level directories instead of following every discovered directory deeper into the site structure, which keeps the scan fast and results manageable when you're just looking for specific hidden directories
