@@ -77,3 +77,11 @@ dirb http://10.0.5.21 -r
 ```
 
 `-r` (non-recursive): Non-recursion limits the scan to only top-level directories instead of following every discovered directory deeper into the site structure, which keeps the scan fast and results manageable when you're just looking for specific hidden directories
+
+<img width="391" height="450" alt="image" src="https://github.com/user-attachments/assets/23120ef8-6b7e-4d5f-9e52-7786ec756990" />
+
+### Try to access one of the above hidden directories 
+
+<img width="1166" height="371" alt="image" src="https://github.com/user-attachments/assets/b57d94d5-0903-448a-8b7d-44bf4695dd87" />
+
+You'll be prompted with an username and password as it is a protected directory
