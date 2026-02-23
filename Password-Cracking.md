@@ -1,0 +1,15 @@
+# Lab
+
+## Using the peregrin.took account from last week dump the last 3 entries in the /etc/passwd file
+
+Following last weeks lab we are using peregrin.took's credentials to ssh into 10.0.5.21, because peregrin is a member of the wheel group and allows us root access to be able to perform a /etc/passwd dump
+
+```bash
+ssh pergerin.took@10.0.5.21
+sudo -i
+tail -n 3 /etc/passwd
+```
+
+* Dumping /etc/passwd displays the system's user account information, including usernames, user IDs, group IDs, home directories, and default shells for each account. In the context of this lab, it helps you identify the users on the target system (like Gandalf, Galadriel, Boromir, etc.) before pairing it with /etc/shadow to attempt password cracking
+
+<img width="399" height="61" alt="image" src="https://github.com/user-attachments/assets/0ba0793e-e5a7-4778-bdf7-9c88c0735bd8" />
