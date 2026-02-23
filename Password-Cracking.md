@@ -18,6 +18,7 @@ tail -n 3 /etc/passwd
 
 ### Analyzation
 
+From this output you can see the last three user accounts on the system: gandalf.grey (UID/GID 1005), boromir (UID/GID 1006), and galadriel (UID/GID 1007). The x in the second field tells you that their passwords are stored in /etc/shadow rather than here, and all three use /bin/bash as their shell, confirming they are real interactive user accounts worth targeting.
 
 
 ## Dump the last 3 entries in the /etc/shadow file
@@ -30,3 +31,6 @@ tail -n 3 /etc/shadow
 ```
 
 <img width="1101" height="66" alt="image" src="https://github.com/user-attachments/assets/54b1a0dd-07e6-43fb-9a0a-2a1894d0f18b" />
+
+### Analyzation
+
