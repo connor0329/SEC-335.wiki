@@ -12,6 +12,10 @@ tail -n 3 /etc/passwd
 
 <img width="399" height="61" alt="image" src="https://github.com/user-attachments/assets/9c87552b-e81c-4496-bf5d-c66a30cdfb17" />
 
+### Analyzation
+
+
+
 * Dumping /etc/passwd displays the system's user account information, including usernames, user IDs, group IDs, home directories, and default shells for each account. In the context of this lab, it helps you identify the users on the target system (like Gandalf, Galadriel, Boromir, etc.) before pairing it with /etc/shadow to attempt password cracking
 
 ## Dump the last 3 entries in the /etc/shadow file
