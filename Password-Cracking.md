@@ -34,3 +34,11 @@ tail -n 3 /etc/shadow
 
 ### Analyzation
 
+This shows the actual password hashes for the same three users. Breaking down the format, each entry follows the pattern username:$algorithm$rounds=N$salt$hash, so for example with galadriel you can see:
+
+* `6` — indicates the SHA-512 hashing algorithm is being used
+* `rounds=1000` — the number of times the hashing function was applied (makes brute forcing slower)
+* `poPWvLT/CfA/sxS/` — this is the salt (random data mixed in before hashing)
+* Everything after the final $ is the actual hashed password
+
+The numbers at the end (like 19143:0:99999:7:::) are password aging fields — things like last changed date, minimum/maximum password age, and expiration warnings. This is exactly the data you'll feed into JtR or Hashcat to attempt cracking.
