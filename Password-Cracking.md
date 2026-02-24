@@ -42,3 +42,37 @@ This shows the actual password hashes for the same three users. Breaking down th
 * Everything after the final `$` is the actual hashed password
 
 The numbers at the end (like 19143:0:99999:7:::) are password aging fields — things like last changed date, minimum/maximum password age, and expiration warnings. This is exactly the data you'll feed into JtR or Hashcat to attempt cracking.
+
+## Copy the two excerpts to a week6 directory on kali and name them etc_passwd.txt and etc_shadow.txt
+
+```bash
+mkdir week6
+cd week6
+```
+
+### etc_passwd.txt
+
+<img width="654" height="74" alt="image" src="https://github.com/user-attachments/assets/213680ef-9a4e-47fe-9115-ca91f6da8b25" />
+
+### etc_shadow.txt
+
+<img width="1109" height="70" alt="image" src="https://github.com/user-attachments/assets/4a0900ee-85d2-4622-9611-bc911c4076f9" />
+
+## Use unshadow to combine both etc_passwd.txt and etc_shadow.txt 
+
+`unshadow` is a utility that combines the `etc_passwd.txt` and `etc_shadow.txt` files into a single file that John the Ripper can parse, since JtR needs both the username info and the password hash together in one place
+
+```bash
+unshadow etc_passwd.txt etc_shadow.txt > unshadowed.txt
+```
+
+## Run John the Ripper against unshadowed.txt
+
+John the Ripper (JtR) is a popular open-source password cracking tool that takes password hashes and attempts to reverse them back into plaintext by hashing wordlist entries and comparing them against the target hash. In this lab, it's being used by feeding it the unshadowed file (which combines /etc/passwd and /etc/shadow) along with a wordlist like rockyou.txt, so it can systematically try thousands of passwords until it finds a match.
+
+```bash
+john --wordlist=/usr/share/wordlists/rockyou.txt unshadowed.txt
+```
+
+* `rockyou.txt` is a famous wordlist that comes from a real 2009 data breach of the RockYou company where over 32 million plaintext passwords were leaked
+* In Kali Linux it comes pre-installed at `/usr/share/wordlists/rockyou.txt` as part of the OS
