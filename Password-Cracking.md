@@ -85,4 +85,10 @@ john --show unshadowed.txt
 
 <img width="884" height="66" alt="image" src="https://github.com/user-attachments/assets/3346d0f8-b862-49d6-9f45-35a1ecae1bb9" />
 
+* Compare this to the below hashed password you'll notice they're the same 
+
+### Gandalfs password 
+
+
+
 This is to demonstrate that you understand the process by showing that when you take the plaintext password, combine it with the same salt and rounds from the shadow file, you get the exact same hash that's stored in `/etc/shadow`
