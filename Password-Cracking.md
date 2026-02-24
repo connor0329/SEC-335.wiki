@@ -107,3 +107,7 @@ hashcat -m 1800 -a 0 -o cracked.txt unshadowed.txt /usr/share/wordlists/rockyou.
 `-a 0` — specifies the attack mode; 0 means dictionary attack, meaning it will go through the wordlist line by line   
 `-o cracked.txt` — output flag; any successfully cracked passwords will be saved to a file called cracked.txt
 
+<img width="1041" height="83" alt="image" src="https://github.com/user-attachments/assets/c58db6e0-89af-49da-a238-fb9a1b964ca9" />
+
+
+
