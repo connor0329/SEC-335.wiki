@@ -103,7 +103,7 @@ hashcat is a fast, open-source password cracking tool that uses your CPU or GPU 
 hashcat -m 1800 -a 0 -o cracked.txt unshadowed.txt /usr/share/wordlists/rockyou.txt
 ```
 
-`-m 1800` — specifies the hash type; 1800 corresponds to sha512crypt which is the $6$ format used in the shadow file.
-`-a 0` — specifies the attack mode; 0 means dictionary attack, meaning it will go through the wordlist line by line
+`-m 1800` — specifies the hash type; 1800 corresponds to sha512crypt which is the $6$ format used in the shadow file   
+`-a 0` — specifies the attack mode; 0 means dictionary attack, meaning it will go through the wordlist line by line   
 `-o cracked.txt` — output flag; any successfully cracked passwords will be saved to a file called cracked.txt
 
