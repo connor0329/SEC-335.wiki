@@ -71,9 +71,18 @@ unshadow etc_passwd.txt etc_shadow.txt > unshadowed.txt
 John the Ripper (JtR) is a popular open-source password cracking tool that takes password hashes and attempts to reverse them back into plaintext by hashing wordlist entries and comparing them against the target hash. In this lab, it's being used by feeding it the unshadowed file (which combines /etc/passwd and /etc/shadow) along with a wordlist like rockyou.txt, so it can systematically try thousands of passwords until it finds a match.
 
 ```bash
-john --wordlist=/usr/share/seclists/Passwords/Common-Credentials/10k-most-common.txt unshadowed.txt
+john --wordlist=/usr/share/wordlists/rockyou.txt unshadowed.txt
 ```
 
-* SecLists is a collection of multiple types of lists used in security testing — things like wordlists, usernames, passwords, fuzzing payloads, and more, all compiled into one package
-* It's maintained by the security community and is essentially a go-to toolkit of pre-made lists so you don't have to hunt down individual wordlists yourself.
+* rockyou.txt is a famous wordlist that comes from a real 2009 data breach of the RockYou company where over 32 million plaintext passwords were leaked
+* On Kali Linux it comes pre-installed at /usr/share/wordlists/rockyou.txt as part of the OS
 
+```bash
+john --show unshadowed.txt
+```
+
+## Using python rehash gandalfs password 
+
+<img width="884" height="66" alt="image" src="https://github.com/user-attachments/assets/3346d0f8-b862-49d6-9f45-35a1ecae1bb9" />
+
+This is to demonstrate that you understand the process by showing that when you take the plaintext password, combine it with the same salt and rounds from the shadow file, you get the exact same hash that's stored in `/etc/shadow`
