@@ -74,5 +74,6 @@ John the Ripper (JtR) is a popular open-source password cracking tool that takes
 john --wordlist=/usr/share/seclists/Passwords/Common-Credentials/10k-most-common.txt unshadowed.txt
 ```
 
-SecLists is a collection of multiple types of lists used in security testing — things like wordlists, usernames, passwords, fuzzing payloads, and more, all compiled into one package. It's maintained by the security community and is essentially a go-to toolkit of pre-made lists so you don't have to hunt down individual wordlists yourself.
+* SecLists is a collection of multiple types of lists used in security testing — things like wordlists, usernames, passwords, fuzzing payloads, and more, all compiled into one package
+* It's maintained by the security community and is essentially a go-to toolkit of pre-made lists so you don't have to hunt down individual wordlists yourself.
 
