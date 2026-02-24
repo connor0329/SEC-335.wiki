@@ -94,3 +94,16 @@ john --show unshadowed.txt
 
 
 This is to demonstrate that you understand the process by showing that when you take the plaintext password, combine it with the same salt and rounds from the shadow file, you get the exact same hash that's stored in `/etc/shadow`
+
+## Run hashcat against unshadowed.txt
+
+hashcat is a fast, open-source password cracking tool that uses your CPU or GPU to crack password hashes through methods like dictionary attacks, brute force, and rule-based attacks. It's considered more powerful than JtR in many cases because it can leverage the GPU for massively parallel processing, making it significantly faster at cracking hashes.
+
+```bash
+hashcat -m 1800 -a 0 -o cracked.txt unshadowed.txt /usr/share/wordlists/rockyou.txt
+```
+
+`-m 1800` — specifies the hash type; 1800 corresponds to sha512crypt which is the $6$ format used in the shadow file.
+`-a 0` — specifies the attack mode; 0 means dictionary attack, meaning it will go through the wordlist line by line
+`-o cracked.txt` — output flag; any successfully cracked passwords will be saved to a file called cracked.txt
+
