@@ -80,6 +80,7 @@ john --wordlist=/usr/share/wordlists/rockyou.txt unshadowed.txt
 ```bash
 john --show unshadowed.txt
 ```
+<img width="742" height="240" alt="image" src="https://github.com/user-attachments/assets/5b127821-eeba-4e6d-8b53-e362d0769dc2" />
 
 ## Using python rehash gandalfs password 
 
