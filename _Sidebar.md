@@ -20,3 +20,6 @@
 # Week 6
 [[Password Cracking]]
 
+# Week 7
+[[]]
+[[PHP Webshells]]
