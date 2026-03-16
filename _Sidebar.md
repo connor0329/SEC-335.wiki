@@ -21,5 +21,5 @@
 [[Password Cracking]]
 
 # Week 7
-[[]]
+[[Exploiting Pippin]]  
 [[PHP Webshells]]
