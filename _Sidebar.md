@@ -23,3 +23,7 @@
 # Week 7
 [[Exploiting Pippen]]  
 [[PHP Webshells]]
+
+# Week 8
+[[Weevely]]  
+[[Reverse Shells]] 
