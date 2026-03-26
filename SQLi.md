@@ -68,7 +68,26 @@ This payload fetches the normal result for id=1, but the injected single quote (
 
 ## A Union select that displays your own value for login name and password
 
-`http`
+`http://127.0.0.1:8090/Less-1?id=-1' UNION SELECT 1,'yourname','yourpassword'--+`
+
+<img width="984" height="321" alt="image" src="https://github.com/user-attachments/assets/b5e173a2-fee7-401a-a02c-c74c7abfccba" />
+
+
+UNION SELECT appends a second query that injects your own values into the three columns the original query expects — the 1 fills the first column (typically an ID), and 'yourname'/'yourpassword' fill the login and password fields, causing the page to display your injected values as if they were pulled from the database.
+
+## Union that displays MySQL user and database
+
+`http://127.0.0.1:8090/Less-1?id=-1' UNION SELECT 1,user(),database()--+`
+
+<img width="986" height="363" alt="image" src="https://github.com/user-attachments/assets/55784ffd-4385-42ac-83dd-b087db48de28" />
+
+
+By using `id=-1` (a non-existent record), the original query returns no results, forcing the database to display the results of the `UNION SELECT` instead — which pulls the current MySQL user (`user()`) and database name (`database()`) as built-in SQL functions, displaying them in the login name and password fields on the page.
+
+* The `1` is just a placeholder for the first column (which the page doesn't display)
+
+
+
 
 
 
