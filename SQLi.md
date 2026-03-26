@@ -112,10 +112,10 @@ SQLmap is an open-source penetration testing tool that automates the detection a
 sqlmap -u "http://127.0.0.1:8090/Less-1?id=1" --level=3 --risk=2 -D security -T users --dump
 ```
 
-`--level=3` and `--risk=2` = medium difficulty/intermediate enumeration   
+* `--level=3` and `--risk=2` = medium difficulty/intermediate enumeration   
    * `--level` and `--risk` control how aggressive sqlmap is with its testing — higher levels test more injection points and use more complex/potentially disruptive payloads
-`-D security` = target the security database   
-`-T users --dump` = dump the users table
+* `-D security` = target the security database   
+* `-T users --dump` = dump the users table
 
 
 <img width="269" height="257" alt="image" src="https://github.com/user-attachments/assets/ff928179-b0a6-42f5-a3d9-d33a8fe03c92" />
