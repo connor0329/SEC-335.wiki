@@ -27,3 +27,6 @@
 # Week 8
 [[Weevely]]  
 [[Reverse Shells]] 
+
+# Week 9 
+[[SQLi]]
