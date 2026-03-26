@@ -48,6 +48,27 @@ nano /week9/sqli-labs-php7/Less-1/index.php
 
 <img width="378" height="135" alt="image" src="https://github.com/user-attachments/assets/49376412-321e-401f-bc7a-d7dc611245af" />
 
+The two added lines (error_reporting(E_ALL) and ini_set('display_errors', 1)) force PHP to display all errors directly in the browser, which is essential for SQLi testing because it exposes database error messages that reveal information about the query structure.
+
+## Display login name and password for an arbitrary user 
+
+`127.0.0.1/Less-1?id=1'--+`
+
+<img width="980" height="361" alt="image" src="https://github.com/user-attachments/assets/526af4a4-cee6-48c0-9d25-86d239a235f9" />
+
+This payload fetches the normal result for id=1, but the injected single quote (') and comment (--+) confirm the site is vulnerable — if the page loads without error, it means the database interpreted the injected characters as SQL syntax rather than plain text input, proving the parameter is unsanitized and open to injection.
+
+## Error condition when columns are exceeded
+
+`http://127.0.0.1:8090/Less-1?id=1' ORDER BY 4--+`
+
+
+<img width="979" height="268" alt="image" src="https://github.com/user-attachments/assets/f5a314e3-7f3f-4c11-bd80-4e4db3fded0c" />
+
+
+## A Union select that displays your own value for login name and password
+
+`http`
 
 
 
