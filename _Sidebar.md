@@ -29,4 +29,6 @@
 [[Reverse Shells]] 
 
 # Week 9 
-[[SQLi]]
+[[SQLi]]  
+[[Exploiting Gloin]] 
+  
