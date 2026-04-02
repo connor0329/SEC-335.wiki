@@ -8,7 +8,7 @@ SUID (Set User ID) programs are executables that run with the permissions of the
 
 A `.c` file is a source code file written in the C programming language, which must be compiled into a binary executable before it can be run
 
-<img width="251" height="271" alt="image" src="https://github.com/user-attachments/assets/c122c1f7-d1ba-44a9-bc45-463e11cb39fa" />
+<img width="283" height="362" alt="image" src="https://github.com/user-attachments/assets/c5ceaec1-9cff-4175-8fb8-16e595620f21" />
 
 This program calls geteuid() to get the effective user ID of the running process, then uses getpwuid() to look up the corresponding username from the system's password database — if found, it prints the username with puts(pw->pw_name), and if the lookup fails for any reason, it prints "Error" instead.
 
@@ -19,3 +19,6 @@ gcc effective_user.c -o effective_user
 ```
 
 This command compiles the `effective_user.c` source code file using the GCC compiler and outputs (`-o`) the resulting executable as a file named `effective_user`, which can then be run directly from the terminal
+
+#### Usage
+
