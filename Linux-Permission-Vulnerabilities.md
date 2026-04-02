@@ -73,4 +73,13 @@ This sets the permissions on `effective_user` to `4755` — the `4` enables the 
 
 Changed from `champuser` to `root`
 
-## 
+## Search for SUID programs on Kali
+
+```bash
+find / -perm -4000 -type f 2>/dev/null
+```
+
+`find /` — search starting from the root directory, covering the entire filesystem   
+`-perm -4000` — find files that have the SUID bit set (the 4000 represents the SUID bit in octal)   
+`-type f` — only return regular files (not directories or symlinks)   
+`2>/dev/null` — redirect any error messages (like "permission denied") to /dev/null, which discards them so your output stays clean
