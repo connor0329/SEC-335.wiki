@@ -48,3 +48,21 @@ stat /usr/bin/passwd
 <img width="561" height="156" alt="image" src="https://github.com/user-attachments/assets/7992a6a8-2158-4dde-b537-db1da555a87b" />
 
 he permissions are `4755` and it's owned by `root` — the leading `4` and the `s` in `rwsr-xr-x` indicate the SUID bit is set, meaning no matter who runs it, it always executes with root's privileges, which is necessary for it to modify `/etc/shadow`
+
+## Modify Ownership and Permission for effective_user
+
+### Ownership
+
+```bash
+sudo chown root:root effective_user
+```
+
+Changes both the owner and the group to `root` 
+
+### Set suid Bit
+
+```bash
+sudo chmod 4775 effective_user
+```
+
+This sets the permissions on `effective_user` to `4755` — the `4` enables the SUID bit so the program runs as root regardless of who executes it
