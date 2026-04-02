@@ -83,3 +83,5 @@ find / -perm -4000 -type f 2>/dev/null
 `-perm -4000` — find files that have the SUID bit set (the 4000 represents the SUID bit in octal)   
 `-type f` — only return regular files (not directories or symlinks)   
 `2>/dev/null` — redirect any error messages (like "permission denied") to /dev/null, which discards them so your output stays clean
+
+<img width="347" height="543" alt="image" src="https://github.com/user-attachments/assets/c829b69a-9b95-4cdd-849b-373d402f55e5" />
