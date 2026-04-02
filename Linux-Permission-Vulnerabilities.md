@@ -66,3 +66,11 @@ sudo chmod 4775 effective_user
 ```
 
 This sets the permissions on `effective_user` to `4755` — the `4` enables the SUID bit so the program runs as root regardless of who executes it
+
+### Rerun the program
+
+<img width="277" height="65" alt="image" src="https://github.com/user-attachments/assets/b7bf80b7-1b23-4ecf-acd9-266d1ec09f57" />
+
+Changed from `champuser` to `root`
+
+## 
