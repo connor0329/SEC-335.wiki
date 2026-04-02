@@ -31,4 +31,7 @@
 # Week 9 
 [[SQLi]]  
 [[Exploiting Gloin]] 
+
+# Week 10 
+[[Linux Permission Vulnerabilities]]
   
