@@ -130,13 +130,13 @@ hydra -l peregrin.took -P pippin_mangled.txt 10.0.5.21 ssh
 ## Criterion/Reflection
 
 ● Are your own passwords guessable?
-no
+no    
 ● Are they repeated over multiple systems and services?
-no
+no   
 ● Are they included in lists such as rockyou?
-no
+no   
 ● How can you improve your password tradecraft?
-Generate very complex passwords and store them in a safe location for reference
+Generate very complex passwords and store them in a safe location for reference   
 
 ● What are you doing right?
 Using very complex and completely unguessable passwords
