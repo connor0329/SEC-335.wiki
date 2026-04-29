@@ -28,3 +28,8 @@ The /admin directory is our target
 
 <img width="876" height="154" alt="image" src="https://github.com/user-attachments/assets/8193c7d5-ac04-4196-bb7c-61c9e64e8420" />
 
+# Exploiting a Gitea post-receive Git Hook to obtain a reverse shell on a target machine
+
+<img width="958" height="587" alt="image" src="https://github.com/user-attachments/assets/97dfc924-ec08-467a-b3d4-170ea1b1015f" />
+
+
