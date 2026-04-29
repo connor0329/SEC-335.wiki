@@ -32,4 +32,17 @@ The /admin directory is our target
 
 <img width="958" height="587" alt="image" src="https://github.com/user-attachments/assets/97dfc924-ec08-467a-b3d4-170ea1b1015f" />
 
+# Finding ssh credentials by examining the app.ini file
+
+<img width="767" height="362" alt="image" src="https://github.com/user-attachments/assets/c0b14d84-2d5b-4447-bb82-f430f2e701cc" />
+
+# Finding the user flag using the ssh credentials from the app.ini file
+
+<img width="493" height="466" alt="image" src="https://github.com/user-attachments/assets/b372de00-1627-4f4f-927f-e4926eb47845" />
+
+# Finding the root flag using an Escalation from a git user shell to root by exploiting a sudo privilege escalation vulnerability
+
+
+
+
 
