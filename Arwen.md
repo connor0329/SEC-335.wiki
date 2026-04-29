@@ -22,3 +22,9 @@ The /admin directory is our target
 
 <img width="1003" height="463" alt="image" src="https://github.com/user-attachments/assets/564449c4-df34-42bf-ba30-f2afc2a56b98" />
 
+# Creating a repo and adding a git post-receive hook
+
+<img width="979" height="300" alt="image" src="https://github.com/user-attachments/assets/cfadd093-f553-4706-8372-c8457c57c2ec" />
+
+<img width="876" height="154" alt="image" src="https://github.com/user-attachments/assets/8193c7d5-ac04-4196-bb7c-61c9e64e8420" />
+
