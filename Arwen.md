@@ -42,6 +42,7 @@ The /admin directory is our target
 
 # Finding the root flag using an Escalation from a git user shell to root by exploiting a sudo privilege escalation vulnerability
 
+<img width="343" height="146" alt="image" src="https://github.com/user-attachments/assets/404c01be-411b-45f0-8f21-3b14e7183e64" />
 
 
 
