@@ -15,13 +15,21 @@ Password: Moria2Featon6
 
 # Exploiting a writable startup directory to plant an msfvenom reverse shell that executes on reboot
 
-<img width="935" height="177" alt="image" src="https://github.com/user-attachments/assets/94f9d894-7b72-4246-84e7-8f54d967976e" />
+<img width="626" height="165" alt="image" src="https://github.com/user-attachments/assets/c0602f62-4dd6-45aa-980c-ca0e8b62c3c5" />
 
 Creating the reverse shell and copying it over to prancingpony
 
-<img width="505" height="168" alt="image" src="https://github.com/user-attachments/assets/7fbcddea-7426-40cb-aa69-7f8460000e9f" />
+<img width="485" height="171" alt="image" src="https://github.com/user-attachments/assets/72c36131-70ca-4b61-b7b4-0b80fa1beac7" />
 
 Moving the reverse shell into the \Wise directory so that on startup the system user will run it
 
 # Restarting prancingpony and activating the reverse shell
+
+<img width="346" height="111" alt="image" src="https://github.com/user-attachments/assets/7b88edd7-9dca-4a08-be97-412f121c7f17" />
+
+# Examining the root flag
+
+<img width="723" height="252" alt="image" src="https://github.com/user-attachments/assets/12012f02-9830-4801-b7c6-6bb24107252e" />
+
+
 
