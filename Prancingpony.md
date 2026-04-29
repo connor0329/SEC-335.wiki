@@ -25,7 +25,8 @@ Moving the reverse shell into the \Wise directory so that on startup the system 
 
 # Restarting prancingpony and activating the reverse shell
 
-<img width="346" height="111" alt="image" src="https://github.com/user-attachments/assets/7b88edd7-9dca-4a08-be97-412f121c7f17" />
+<img width="343" height="108" alt="image" src="https://github.com/user-attachments/assets/d3950bba-af90-4fdb-9574-fbd4a55b2d58" />
+
 
 # Examining the root flag
 
