@@ -23,12 +23,12 @@ Creating the reverse shell and copying it over to prancingpony
 
 Moving the reverse shell into the \Wise directory so that on startup the system user will run it
 
-# Restarting prancingpony and activating the reverse shell
+<img width="581" height="62" alt="image" src="https://github.com/user-attachments/assets/42ea1c0b-bceb-4da6-9651-c014381ac33e" />
 
-<img width="343" height="108" alt="image" src="https://github.com/user-attachments/assets/d3950bba-af90-4fdb-9574-fbd4a55b2d58" />
+Restarting to activate the reverse shell
 
 
-# Examining the root flag
+# Examining the root flag via reverse shell
 
 <img width="723" height="252" alt="image" src="https://github.com/user-attachments/assets/12012f02-9830-4801-b7c6-6bb24107252e" />
 
