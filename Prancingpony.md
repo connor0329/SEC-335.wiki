@@ -23,4 +23,5 @@ Creating the reverse shell and copying it over to prancingpony
 
 Moving the reverse shell into the \Wise directory so that on startup the system user will run it
 
-# 
+# Restarting prancingpony and activating the reverse shell
+
